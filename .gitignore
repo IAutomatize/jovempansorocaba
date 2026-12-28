@@ -1,0 +1,5 @@
+# Repositório público: só o mídia kit (index.html) é enviado.
+# Para liberar outro arquivo, adicione uma linha como: !/og.jpg
+/*
+!/.gitignore
+!/index.html
